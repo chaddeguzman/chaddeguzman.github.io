@@ -1,28 +1,22 @@
 {
   "username": "chaddeguzman",
-  "generatedAt": "2026-12-31T10:12:15.014241+00:00",
-  "year": 2026,
-  "from": "2026-01-01",
-  "to": "2026-12-31",
-  "totalContributions": 1514,
+  "generatedAt": "2027-01-01T10:42:35.189553+00:00",
+  "year": 2027,
+  "from": "2027-01-01",
+  "to": "2027-12-31",
+  "totalContributions": 0,
   "weeks": [
     {
-      "firstDay": "2026-01-01",
+      "firstDay": "2027-01-01",
       "contributionDays": [
         {
-          "date": "2026-01-01",
-          "weekday": 4,
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2026-01-02",
+          "date": "2027-01-01",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-01-03",
+          "date": "2027-01-02",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -30,46 +24,46 @@
       ]
     },
     {
-      "firstDay": "2026-01-04",
+      "firstDay": "2027-01-03",
       "contributionDays": [
         {
-          "date": "2026-01-04",
+          "date": "2027-01-03",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-01-05",
+          "date": "2027-01-04",
           "weekday": 1,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-01-06",
+          "date": "2027-01-05",
           "weekday": 2,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-01-07",
+          "date": "2027-01-06",
           "weekday": 3,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-01-08",
+          "date": "2027-01-07",
           "weekday": 4,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-01-09",
+          "date": "2027-01-08",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-01-10",
+          "date": "2027-01-09",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -77,46 +71,46 @@
       ]
     },
     {
-      "firstDay": "2026-01-11",
+      "firstDay": "2027-01-10",
       "contributionDays": [
         {
-          "date": "2026-01-11",
+          "date": "2027-01-10",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-01-12",
+          "date": "2027-01-11",
           "weekday": 1,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-01-13",
+          "date": "2027-01-12",
           "weekday": 2,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-01-14",
+          "date": "2027-01-13",
           "weekday": 3,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-01-15",
+          "date": "2027-01-14",
           "weekday": 4,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-01-16",
+          "date": "2027-01-15",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-01-17",
+          "date": "2027-01-16",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -124,46 +118,46 @@
       ]
     },
     {
-      "firstDay": "2026-01-18",
+      "firstDay": "2027-01-17",
       "contributionDays": [
         {
-          "date": "2026-01-18",
+          "date": "2027-01-17",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-01-19",
+          "date": "2027-01-18",
           "weekday": 1,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-01-20",
+          "date": "2027-01-19",
           "weekday": 2,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-01-21",
+          "date": "2027-01-20",
           "weekday": 3,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-01-22",
+          "date": "2027-01-21",
           "weekday": 4,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-01-23",
+          "date": "2027-01-22",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-01-24",
+          "date": "2027-01-23",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -171,46 +165,46 @@
       ]
     },
     {
-      "firstDay": "2026-01-25",
+      "firstDay": "2027-01-24",
       "contributionDays": [
         {
-          "date": "2026-01-25",
+          "date": "2027-01-24",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-01-26",
+          "date": "2027-01-25",
           "weekday": 1,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-01-27",
+          "date": "2027-01-26",
           "weekday": 2,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-01-28",
+          "date": "2027-01-27",
           "weekday": 3,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-01-29",
+          "date": "2027-01-28",
           "weekday": 4,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-01-30",
+          "date": "2027-01-29",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-01-31",
+          "date": "2027-01-30",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -218,46 +212,46 @@
       ]
     },
     {
-      "firstDay": "2026-02-01",
+      "firstDay": "2027-01-31",
       "contributionDays": [
         {
-          "date": "2026-02-01",
+          "date": "2027-01-31",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-02-02",
+          "date": "2027-02-01",
           "weekday": 1,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-02-03",
+          "date": "2027-02-02",
           "weekday": 2,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-02-04",
+          "date": "2027-02-03",
           "weekday": 3,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-02-05",
+          "date": "2027-02-04",
           "weekday": 4,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-02-06",
+          "date": "2027-02-05",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-02-07",
+          "date": "2027-02-06",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -265,46 +259,46 @@
       ]
     },
     {
-      "firstDay": "2026-02-08",
+      "firstDay": "2027-02-07",
       "contributionDays": [
         {
-          "date": "2026-02-08",
+          "date": "2027-02-07",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-02-09",
+          "date": "2027-02-08",
           "weekday": 1,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-02-10",
+          "date": "2027-02-09",
           "weekday": 2,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-02-11",
+          "date": "2027-02-10",
           "weekday": 3,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-02-12",
+          "date": "2027-02-11",
           "weekday": 4,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-02-13",
+          "date": "2027-02-12",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-02-14",
+          "date": "2027-02-13",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -312,46 +306,46 @@
       ]
     },
     {
-      "firstDay": "2026-02-15",
+      "firstDay": "2027-02-14",
       "contributionDays": [
         {
-          "date": "2026-02-15",
+          "date": "2027-02-14",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-02-16",
+          "date": "2027-02-15",
           "weekday": 1,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-02-17",
+          "date": "2027-02-16",
           "weekday": 2,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-02-18",
+          "date": "2027-02-17",
           "weekday": 3,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-02-19",
+          "date": "2027-02-18",
           "weekday": 4,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-02-20",
+          "date": "2027-02-19",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-02-21",
+          "date": "2027-02-20",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -359,46 +353,46 @@
       ]
     },
     {
-      "firstDay": "2026-02-22",
+      "firstDay": "2027-02-21",
       "contributionDays": [
         {
-          "date": "2026-02-22",
+          "date": "2027-02-21",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-02-23",
+          "date": "2027-02-22",
           "weekday": 1,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-02-24",
+          "date": "2027-02-23",
           "weekday": 2,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-02-25",
+          "date": "2027-02-24",
           "weekday": 3,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-02-26",
+          "date": "2027-02-25",
           "weekday": 4,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-02-27",
+          "date": "2027-02-26",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-02-28",
+          "date": "2027-02-27",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -406,46 +400,46 @@
       ]
     },
     {
-      "firstDay": "2026-03-01",
+      "firstDay": "2027-02-28",
       "contributionDays": [
         {
-          "date": "2026-03-01",
+          "date": "2027-02-28",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-03-02",
+          "date": "2027-03-01",
           "weekday": 1,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-03-03",
+          "date": "2027-03-02",
           "weekday": 2,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-03-04",
+          "date": "2027-03-03",
           "weekday": 3,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-03-05",
+          "date": "2027-03-04",
           "weekday": 4,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-03-06",
+          "date": "2027-03-05",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-03-07",
+          "date": "2027-03-06",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -453,46 +447,46 @@
       ]
     },
     {
-      "firstDay": "2026-03-08",
+      "firstDay": "2027-03-07",
       "contributionDays": [
         {
-          "date": "2026-03-08",
+          "date": "2027-03-07",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-03-09",
+          "date": "2027-03-08",
           "weekday": 1,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-03-10",
+          "date": "2027-03-09",
           "weekday": 2,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-03-11",
+          "date": "2027-03-10",
           "weekday": 3,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-03-12",
+          "date": "2027-03-11",
           "weekday": 4,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-03-13",
+          "date": "2027-03-12",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-03-14",
+          "date": "2027-03-13",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -500,46 +494,46 @@
       ]
     },
     {
-      "firstDay": "2026-03-15",
+      "firstDay": "2027-03-14",
       "contributionDays": [
         {
-          "date": "2026-03-15",
+          "date": "2027-03-14",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-03-16",
+          "date": "2027-03-15",
           "weekday": 1,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-03-17",
+          "date": "2027-03-16",
           "weekday": 2,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-03-18",
+          "date": "2027-03-17",
           "weekday": 3,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-03-19",
+          "date": "2027-03-18",
           "weekday": 4,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-03-20",
+          "date": "2027-03-19",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-03-21",
+          "date": "2027-03-20",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -547,46 +541,46 @@
       ]
     },
     {
-      "firstDay": "2026-03-22",
+      "firstDay": "2027-03-21",
       "contributionDays": [
         {
-          "date": "2026-03-22",
+          "date": "2027-03-21",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-03-23",
+          "date": "2027-03-22",
           "weekday": 1,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-03-24",
+          "date": "2027-03-23",
           "weekday": 2,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-03-25",
+          "date": "2027-03-24",
           "weekday": 3,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-03-26",
+          "date": "2027-03-25",
           "weekday": 4,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-03-27",
+          "date": "2027-03-26",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-03-28",
+          "date": "2027-03-27",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -594,46 +588,46 @@
       ]
     },
     {
-      "firstDay": "2026-03-29",
+      "firstDay": "2027-03-28",
       "contributionDays": [
         {
-          "date": "2026-03-29",
+          "date": "2027-03-28",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-03-30",
+          "date": "2027-03-29",
           "weekday": 1,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-03-31",
+          "date": "2027-03-30",
           "weekday": 2,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-04-01",
+          "date": "2027-03-31",
           "weekday": 3,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-04-02",
+          "date": "2027-04-01",
           "weekday": 4,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-04-03",
+          "date": "2027-04-02",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-04-04",
+          "date": "2027-04-03",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -641,46 +635,46 @@
       ]
     },
     {
-      "firstDay": "2026-04-05",
+      "firstDay": "2027-04-04",
       "contributionDays": [
         {
-          "date": "2026-04-05",
+          "date": "2027-04-04",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-04-06",
+          "date": "2027-04-05",
           "weekday": 1,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-04-07",
+          "date": "2027-04-06",
           "weekday": 2,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-04-08",
+          "date": "2027-04-07",
           "weekday": 3,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-04-09",
+          "date": "2027-04-08",
           "weekday": 4,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-04-10",
+          "date": "2027-04-09",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-04-11",
+          "date": "2027-04-10",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -688,46 +682,46 @@
       ]
     },
     {
-      "firstDay": "2026-04-12",
+      "firstDay": "2027-04-11",
       "contributionDays": [
         {
-          "date": "2026-04-12",
+          "date": "2027-04-11",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-04-13",
+          "date": "2027-04-12",
           "weekday": 1,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-04-14",
+          "date": "2027-04-13",
           "weekday": 2,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-04-15",
+          "date": "2027-04-14",
           "weekday": 3,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-04-16",
+          "date": "2027-04-15",
           "weekday": 4,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-04-17",
+          "date": "2027-04-16",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-04-18",
+          "date": "2027-04-17",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -735,46 +729,46 @@
       ]
     },
     {
-      "firstDay": "2026-04-19",
+      "firstDay": "2027-04-18",
       "contributionDays": [
         {
-          "date": "2026-04-19",
+          "date": "2027-04-18",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-04-20",
+          "date": "2027-04-19",
           "weekday": 1,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-04-21",
+          "date": "2027-04-20",
           "weekday": 2,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-04-22",
+          "date": "2027-04-21",
           "weekday": 3,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-04-23",
+          "date": "2027-04-22",
           "weekday": 4,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-04-24",
+          "date": "2027-04-23",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-04-25",
+          "date": "2027-04-24",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -782,46 +776,46 @@
       ]
     },
     {
-      "firstDay": "2026-04-26",
+      "firstDay": "2027-04-25",
       "contributionDays": [
         {
-          "date": "2026-04-26",
+          "date": "2027-04-25",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-04-27",
+          "date": "2027-04-26",
           "weekday": 1,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-04-28",
+          "date": "2027-04-27",
           "weekday": 2,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-04-29",
+          "date": "2027-04-28",
           "weekday": 3,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-04-30",
+          "date": "2027-04-29",
           "weekday": 4,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-05-01",
+          "date": "2027-04-30",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-05-02",
+          "date": "2027-05-01",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -829,46 +823,46 @@
       ]
     },
     {
-      "firstDay": "2026-05-03",
+      "firstDay": "2027-05-02",
       "contributionDays": [
         {
-          "date": "2026-05-03",
+          "date": "2027-05-02",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-05-04",
+          "date": "2027-05-03",
           "weekday": 1,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-05-05",
+          "date": "2027-05-04",
           "weekday": 2,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-05-06",
+          "date": "2027-05-05",
           "weekday": 3,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-05-07",
+          "date": "2027-05-06",
           "weekday": 4,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-05-08",
+          "date": "2027-05-07",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-05-09",
+          "date": "2027-05-08",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -876,46 +870,46 @@
       ]
     },
     {
-      "firstDay": "2026-05-10",
+      "firstDay": "2027-05-09",
       "contributionDays": [
         {
-          "date": "2026-05-10",
+          "date": "2027-05-09",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-05-11",
+          "date": "2027-05-10",
           "weekday": 1,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-05-12",
+          "date": "2027-05-11",
           "weekday": 2,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-05-13",
+          "date": "2027-05-12",
           "weekday": 3,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-05-14",
+          "date": "2027-05-13",
           "weekday": 4,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-05-15",
+          "date": "2027-05-14",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-05-16",
+          "date": "2027-05-15",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -923,140 +917,46 @@
       ]
     },
     {
-      "firstDay": "2026-05-17",
+      "firstDay": "2027-05-16",
       "contributionDays": [
         {
-          "date": "2026-05-17",
+          "date": "2027-05-16",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-05-18",
-          "weekday": 1,
-          "count": 2,
-          "level": 1
-        },
-        {
-          "date": "2026-05-19",
-          "weekday": 2,
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2026-05-20",
-          "weekday": 3,
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2026-05-21",
-          "weekday": 4,
-          "count": 6,
-          "level": 1
-        },
-        {
-          "date": "2026-05-22",
-          "weekday": 5,
-          "count": 25,
-          "level": 2
-        },
-        {
-          "date": "2026-05-23",
-          "weekday": 6,
-          "count": 29,
-          "level": 2
-        }
-      ]
-    },
-    {
-      "firstDay": "2026-05-24",
-      "contributionDays": [
-        {
-          "date": "2026-05-24",
-          "weekday": 0,
-          "count": 3,
-          "level": 1
-        },
-        {
-          "date": "2026-05-25",
-          "weekday": 1,
-          "count": 31,
-          "level": 2
-        },
-        {
-          "date": "2026-05-26",
-          "weekday": 2,
-          "count": 10,
-          "level": 1
-        },
-        {
-          "date": "2026-05-27",
-          "weekday": 3,
-          "count": 1,
-          "level": 1
-        },
-        {
-          "date": "2026-05-28",
-          "weekday": 4,
-          "count": 20,
-          "level": 2
-        },
-        {
-          "date": "2026-05-29",
-          "weekday": 5,
-          "count": 25,
-          "level": 2
-        },
-        {
-          "date": "2026-05-30",
-          "weekday": 6,
-          "count": 10,
-          "level": 1
-        }
-      ]
-    },
-    {
-      "firstDay": "2026-05-31",
-      "contributionDays": [
-        {
-          "date": "2026-05-31",
-          "weekday": 0,
-          "count": 6,
-          "level": 1
-        },
-        {
-          "date": "2026-06-01",
+          "date": "2027-05-17",
           "weekday": 1,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-06-02",
+          "date": "2027-05-18",
           "weekday": 2,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-06-03",
+          "date": "2027-05-19",
           "weekday": 3,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-06-04",
+          "date": "2027-05-20",
           "weekday": 4,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-06-05",
+          "date": "2027-05-21",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-06-06",
+          "date": "2027-05-22",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -1064,46 +964,46 @@
       ]
     },
     {
-      "firstDay": "2026-06-07",
+      "firstDay": "2027-05-23",
       "contributionDays": [
         {
-          "date": "2026-06-07",
+          "date": "2027-05-23",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-06-08",
+          "date": "2027-05-24",
           "weekday": 1,
-          "count": 1,
-          "level": 1
+          "count": 0,
+          "level": 0
         },
         {
-          "date": "2026-06-09",
+          "date": "2027-05-25",
           "weekday": 2,
-          "count": 8,
-          "level": 1
+          "count": 0,
+          "level": 0
         },
         {
-          "date": "2026-06-10",
+          "date": "2027-05-26",
           "weekday": 3,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-06-11",
+          "date": "2027-05-27",
           "weekday": 4,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-06-12",
+          "date": "2027-05-28",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-06-13",
+          "date": "2027-05-29",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -1111,46 +1011,46 @@
       ]
     },
     {
-      "firstDay": "2026-06-14",
+      "firstDay": "2027-05-30",
       "contributionDays": [
         {
-          "date": "2026-06-14",
+          "date": "2027-05-30",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-06-15",
+          "date": "2027-05-31",
           "weekday": 1,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-06-16",
+          "date": "2027-06-01",
           "weekday": 2,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-06-17",
+          "date": "2027-06-02",
           "weekday": 3,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-06-18",
+          "date": "2027-06-03",
           "weekday": 4,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-06-19",
+          "date": "2027-06-04",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-06-20",
+          "date": "2027-06-05",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -1158,234 +1058,46 @@
       ]
     },
     {
-      "firstDay": "2026-06-21",
+      "firstDay": "2027-06-06",
       "contributionDays": [
         {
-          "date": "2026-06-21",
+          "date": "2027-06-06",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-06-22",
+          "date": "2027-06-07",
           "weekday": 1,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-06-23",
+          "date": "2027-06-08",
           "weekday": 2,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-06-24",
+          "date": "2027-06-09",
           "weekday": 3,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-06-25",
-          "weekday": 4,
-          "count": 14,
-          "level": 1
-        },
-        {
-          "date": "2026-06-26",
-          "weekday": 5,
-          "count": 8,
-          "level": 1
-        },
-        {
-          "date": "2026-06-27",
-          "weekday": 6,
-          "count": 8,
-          "level": 1
-        }
-      ]
-    },
-    {
-      "firstDay": "2026-06-28",
-      "contributionDays": [
-        {
-          "date": "2026-06-28",
-          "weekday": 0,
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2026-06-29",
-          "weekday": 1,
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2026-06-30",
-          "weekday": 2,
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2026-07-01",
-          "weekday": 3,
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2026-07-02",
+          "date": "2027-06-10",
           "weekday": 4,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-07-03",
+          "date": "2027-06-11",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-07-04",
-          "weekday": 6,
-          "count": 1,
-          "level": 1
-        }
-      ]
-    },
-    {
-      "firstDay": "2026-07-05",
-      "contributionDays": [
-        {
-          "date": "2026-07-05",
-          "weekday": 0,
-          "count": 8,
-          "level": 1
-        },
-        {
-          "date": "2026-07-06",
-          "weekday": 1,
-          "count": 47,
-          "level": 3
-        },
-        {
-          "date": "2026-07-07",
-          "weekday": 2,
-          "count": 5,
-          "level": 1
-        },
-        {
-          "date": "2026-07-08",
-          "weekday": 3,
-          "count": 3,
-          "level": 1
-        },
-        {
-          "date": "2026-07-09",
-          "weekday": 4,
-          "count": 30,
-          "level": 2
-        },
-        {
-          "date": "2026-07-10",
-          "weekday": 5,
-          "count": 37,
-          "level": 3
-        },
-        {
-          "date": "2026-07-11",
-          "weekday": 6,
-          "count": 19,
-          "level": 2
-        }
-      ]
-    },
-    {
-      "firstDay": "2026-07-12",
-      "contributionDays": [
-        {
-          "date": "2026-07-12",
-          "weekday": 0,
-          "count": 15,
-          "level": 1
-        },
-        {
-          "date": "2026-07-13",
-          "weekday": 1,
-          "count": 13,
-          "level": 1
-        },
-        {
-          "date": "2026-07-14",
-          "weekday": 2,
-          "count": 16,
-          "level": 2
-        },
-        {
-          "date": "2026-07-15",
-          "weekday": 3,
-          "count": 2,
-          "level": 1
-        },
-        {
-          "date": "2026-07-16",
-          "weekday": 4,
-          "count": 9,
-          "level": 1
-        },
-        {
-          "date": "2026-07-17",
-          "weekday": 5,
-          "count": 2,
-          "level": 1
-        },
-        {
-          "date": "2026-07-18",
-          "weekday": 6,
-          "count": 1,
-          "level": 1
-        }
-      ]
-    },
-    {
-      "firstDay": "2026-07-19",
-      "contributionDays": [
-        {
-          "date": "2026-07-19",
-          "weekday": 0,
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2026-07-20",
-          "weekday": 1,
-          "count": 23,
-          "level": 2
-        },
-        {
-          "date": "2026-07-21",
-          "weekday": 2,
-          "count": 2,
-          "level": 1
-        },
-        {
-          "date": "2026-07-22",
-          "weekday": 3,
-          "count": 4,
-          "level": 1
-        },
-        {
-          "date": "2026-07-23",
-          "weekday": 4,
-          "count": 34,
-          "level": 3
-        },
-        {
-          "date": "2026-07-24",
-          "weekday": 5,
-          "count": 39,
-          "level": 3
-        },
-        {
-          "date": "2026-07-25",
+          "date": "2027-06-12",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -1393,93 +1105,46 @@
       ]
     },
     {
-      "firstDay": "2026-07-26",
+      "firstDay": "2027-06-13",
       "contributionDays": [
         {
-          "date": "2026-07-26",
+          "date": "2027-06-13",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-07-27",
+          "date": "2027-06-14",
           "weekday": 1,
-          "count": 1,
-          "level": 1
+          "count": 0,
+          "level": 0
         },
         {
-          "date": "2026-07-28",
+          "date": "2027-06-15",
           "weekday": 2,
-          "count": 19,
-          "level": 2
+          "count": 0,
+          "level": 0
         },
         {
-          "date": "2026-07-29",
+          "date": "2027-06-16",
           "weekday": 3,
-          "count": 8,
-          "level": 1
+          "count": 0,
+          "level": 0
         },
         {
-          "date": "2026-07-30",
+          "date": "2027-06-17",
           "weekday": 4,
-          "count": 12,
-          "level": 1
+          "count": 0,
+          "level": 0
         },
         {
-          "date": "2026-07-31",
+          "date": "2027-06-18",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-08-01",
-          "weekday": 6,
-          "count": 2,
-          "level": 1
-        }
-      ]
-    },
-    {
-      "firstDay": "2026-08-02",
-      "contributionDays": [
-        {
-          "date": "2026-08-02",
-          "weekday": 0,
-          "count": 2,
-          "level": 1
-        },
-        {
-          "date": "2026-08-03",
-          "weekday": 1,
-          "count": 9,
-          "level": 1
-        },
-        {
-          "date": "2026-08-04",
-          "weekday": 2,
-          "count": 14,
-          "level": 1
-        },
-        {
-          "date": "2026-08-05",
-          "weekday": 3,
-          "count": 2,
-          "level": 1
-        },
-        {
-          "date": "2026-08-06",
-          "weekday": 4,
-          "count": 2,
-          "level": 1
-        },
-        {
-          "date": "2026-08-07",
-          "weekday": 5,
-          "count": 2,
-          "level": 1
-        },
-        {
-          "date": "2026-08-08",
+          "date": "2027-06-19",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -1487,46 +1152,46 @@
       ]
     },
     {
-      "firstDay": "2026-08-09",
+      "firstDay": "2027-06-20",
       "contributionDays": [
         {
-          "date": "2026-08-09",
+          "date": "2027-06-20",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-08-10",
+          "date": "2027-06-21",
           "weekday": 1,
-          "count": 4,
-          "level": 1
+          "count": 0,
+          "level": 0
         },
         {
-          "date": "2026-08-11",
+          "date": "2027-06-22",
           "weekday": 2,
-          "count": 4,
-          "level": 1
+          "count": 0,
+          "level": 0
         },
         {
-          "date": "2026-08-12",
+          "date": "2027-06-23",
           "weekday": 3,
-          "count": 2,
-          "level": 1
+          "count": 0,
+          "level": 0
         },
         {
-          "date": "2026-08-13",
+          "date": "2027-06-24",
           "weekday": 4,
-          "count": 2,
-          "level": 1
+          "count": 0,
+          "level": 0
         },
         {
-          "date": "2026-08-14",
+          "date": "2027-06-25",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-08-15",
+          "date": "2027-06-26",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -1534,187 +1199,46 @@
       ]
     },
     {
-      "firstDay": "2026-08-16",
+      "firstDay": "2027-06-27",
       "contributionDays": [
         {
-          "date": "2026-08-16",
-          "weekday": 0,
-          "count": 2,
-          "level": 1
-        },
-        {
-          "date": "2026-08-17",
-          "weekday": 1,
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2026-08-18",
-          "weekday": 2,
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2026-08-19",
-          "weekday": 3,
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2026-08-20",
-          "weekday": 4,
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2026-08-21",
-          "weekday": 5,
-          "count": 2,
-          "level": 1
-        },
-        {
-          "date": "2026-08-22",
-          "weekday": 6,
-          "count": 2,
-          "level": 1
-        }
-      ]
-    },
-    {
-      "firstDay": "2026-08-23",
-      "contributionDays": [
-        {
-          "date": "2026-08-23",
+          "date": "2027-06-27",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-08-24",
+          "date": "2027-06-28",
           "weekday": 1,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-08-25",
+          "date": "2027-06-29",
           "weekday": 2,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-08-26",
+          "date": "2027-06-30",
           "weekday": 3,
-          "count": 2,
-          "level": 1
+          "count": 0,
+          "level": 0
         },
         {
-          "date": "2026-08-27",
+          "date": "2027-07-01",
           "weekday": 4,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-08-28",
+          "date": "2027-07-02",
           "weekday": 5,
-          "count": 10,
-          "level": 1
-        },
-        {
-          "date": "2026-08-29",
-          "weekday": 6,
-          "count": 20,
-          "level": 2
-        }
-      ]
-    },
-    {
-      "firstDay": "2026-08-30",
-      "contributionDays": [
-        {
-          "date": "2026-08-30",
-          "weekday": 0,
-          "count": 14,
-          "level": 1
-        },
-        {
-          "date": "2026-08-31",
-          "weekday": 1,
-          "count": 8,
-          "level": 1
-        },
-        {
-          "date": "2026-09-01",
-          "weekday": 2,
-          "count": 22,
-          "level": 2
-        },
-        {
-          "date": "2026-09-02",
-          "weekday": 3,
-          "count": 6,
-          "level": 1
-        },
-        {
-          "date": "2026-09-03",
-          "weekday": 4,
-          "count": 4,
-          "level": 1
-        },
-        {
-          "date": "2026-09-04",
-          "weekday": 5,
-          "count": 5,
-          "level": 1
-        },
-        {
-          "date": "2026-09-05",
-          "weekday": 6,
-          "count": 7,
-          "level": 1
-        }
-      ]
-    },
-    {
-      "firstDay": "2026-09-06",
-      "contributionDays": [
-        {
-          "date": "2026-09-06",
-          "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-09-07",
-          "weekday": 1,
-          "count": 4,
-          "level": 1
-        },
-        {
-          "date": "2026-09-08",
-          "weekday": 2,
-          "count": 5,
-          "level": 1
-        },
-        {
-          "date": "2026-09-09",
-          "weekday": 3,
-          "count": 11,
-          "level": 1
-        },
-        {
-          "date": "2026-09-10",
-          "weekday": 4,
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2026-09-11",
-          "weekday": 5,
-          "count": 2,
-          "level": 1
-        },
-        {
-          "date": "2026-09-12",
+          "date": "2027-07-03",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -1722,140 +1246,46 @@
       ]
     },
     {
-      "firstDay": "2026-09-13",
+      "firstDay": "2027-07-04",
       "contributionDays": [
         {
-          "date": "2026-09-13",
+          "date": "2027-07-04",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-09-14",
+          "date": "2027-07-05",
           "weekday": 1,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-09-15",
+          "date": "2027-07-06",
           "weekday": 2,
-          "count": 11,
-          "level": 1
-        },
-        {
-          "date": "2026-09-16",
-          "weekday": 3,
-          "count": 11,
-          "level": 1
-        },
-        {
-          "date": "2026-09-17",
-          "weekday": 4,
-          "count": 16,
-          "level": 2
-        },
-        {
-          "date": "2026-09-18",
-          "weekday": 5,
-          "count": 3,
-          "level": 1
-        },
-        {
-          "date": "2026-09-19",
-          "weekday": 6,
-          "count": 8,
-          "level": 1
-        }
-      ]
-    },
-    {
-      "firstDay": "2026-09-20",
-      "contributionDays": [
-        {
-          "date": "2026-09-20",
-          "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-09-21",
-          "weekday": 1,
-          "count": 6,
-          "level": 1
-        },
-        {
-          "date": "2026-09-22",
-          "weekday": 2,
-          "count": 24,
-          "level": 2
-        },
-        {
-          "date": "2026-09-23",
+          "date": "2027-07-07",
           "weekday": 3,
-          "count": 8,
-          "level": 1
-        },
-        {
-          "date": "2026-09-24",
-          "weekday": 4,
-          "count": 15,
-          "level": 1
-        },
-        {
-          "date": "2026-09-25",
-          "weekday": 5,
-          "count": 27,
-          "level": 2
-        },
-        {
-          "date": "2026-09-26",
-          "weekday": 6,
-          "count": 10,
-          "level": 1
-        }
-      ]
-    },
-    {
-      "firstDay": "2026-09-27",
-      "contributionDays": [
-        {
-          "date": "2026-09-27",
-          "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-09-28",
-          "weekday": 1,
-          "count": 8,
-          "level": 1
-        },
-        {
-          "date": "2026-09-29",
-          "weekday": 2,
-          "count": 2,
-          "level": 1
-        },
-        {
-          "date": "2026-09-30",
-          "weekday": 3,
-          "count": 11,
-          "level": 1
-        },
-        {
-          "date": "2026-10-01",
+          "date": "2027-07-08",
           "weekday": 4,
-          "count": 33,
-          "level": 3
+          "count": 0,
+          "level": 0
         },
         {
-          "date": "2026-10-02",
+          "date": "2027-07-09",
           "weekday": 5,
-          "count": 18,
-          "level": 2
+          "count": 0,
+          "level": 0
         },
         {
-          "date": "2026-10-03",
+          "date": "2027-07-10",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -1863,46 +1293,46 @@
       ]
     },
     {
-      "firstDay": "2026-10-04",
+      "firstDay": "2027-07-11",
       "contributionDays": [
         {
-          "date": "2026-10-04",
+          "date": "2027-07-11",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-10-05",
+          "date": "2027-07-12",
           "weekday": 1,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2027-07-13",
           "weekday": 2,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-10-07",
+          "date": "2027-07-14",
           "weekday": 3,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-10-08",
+          "date": "2027-07-15",
           "weekday": 4,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-10-09",
+          "date": "2027-07-16",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-10-10",
+          "date": "2027-07-17",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -1910,93 +1340,46 @@
       ]
     },
     {
-      "firstDay": "2026-10-11",
+      "firstDay": "2027-07-18",
       "contributionDays": [
         {
-          "date": "2026-10-11",
+          "date": "2027-07-18",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-10-12",
+          "date": "2027-07-19",
           "weekday": 1,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2027-07-20",
           "weekday": 2,
-          "count": 15,
-          "level": 1
-        },
-        {
-          "date": "2026-10-14",
-          "weekday": 3,
-          "count": 3,
-          "level": 1
-        },
-        {
-          "date": "2026-10-15",
-          "weekday": 4,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-10-16",
-          "weekday": 5,
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2026-10-17",
-          "weekday": 6,
-          "count": 2,
-          "level": 1
-        }
-      ]
-    },
-    {
-      "firstDay": "2026-10-18",
-      "contributionDays": [
-        {
-          "date": "2026-10-18",
-          "weekday": 0,
-          "count": 4,
-          "level": 1
-        },
-        {
-          "date": "2026-10-19",
-          "weekday": 1,
-          "count": 17,
-          "level": 2
-        },
-        {
-          "date": "2026-10-20",
-          "weekday": 2,
-          "count": 3,
-          "level": 1
-        },
-        {
-          "date": "2026-10-21",
+          "date": "2027-07-21",
           "weekday": 3,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-10-22",
+          "date": "2027-07-22",
           "weekday": 4,
-          "count": 21,
-          "level": 2
+          "count": 0,
+          "level": 0
         },
         {
-          "date": "2026-10-23",
+          "date": "2027-07-23",
           "weekday": 5,
-          "count": 9,
-          "level": 1
+          "count": 0,
+          "level": 0
         },
         {
-          "date": "2026-10-24",
+          "date": "2027-07-24",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -2004,46 +1387,46 @@
       ]
     },
     {
-      "firstDay": "2026-10-25",
+      "firstDay": "2027-07-25",
       "contributionDays": [
         {
-          "date": "2026-10-25",
+          "date": "2027-07-25",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-10-26",
+          "date": "2027-07-26",
           "weekday": 1,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2027-07-27",
           "weekday": 2,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-10-28",
+          "date": "2027-07-28",
           "weekday": 3,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-10-29",
+          "date": "2027-07-29",
           "weekday": 4,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-10-30",
+          "date": "2027-07-30",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-10-31",
+          "date": "2027-07-31",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -2051,46 +1434,46 @@
       ]
     },
     {
-      "firstDay": "2026-11-01",
+      "firstDay": "2027-08-01",
       "contributionDays": [
         {
-          "date": "2026-11-01",
+          "date": "2027-08-01",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-11-02",
+          "date": "2027-08-02",
           "weekday": 1,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2027-08-03",
           "weekday": 2,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-11-04",
+          "date": "2027-08-04",
           "weekday": 3,
-          "count": 9,
-          "level": 1
+          "count": 0,
+          "level": 0
         },
         {
-          "date": "2026-11-05",
+          "date": "2027-08-05",
           "weekday": 4,
-          "count": 62,
-          "level": 4
+          "count": 0,
+          "level": 0
         },
         {
-          "date": "2026-11-06",
+          "date": "2027-08-06",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-11-07",
+          "date": "2027-08-07",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -2098,46 +1481,46 @@
       ]
     },
     {
-      "firstDay": "2026-11-08",
+      "firstDay": "2027-08-08",
       "contributionDays": [
         {
-          "date": "2026-11-08",
+          "date": "2027-08-08",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-11-09",
+          "date": "2027-08-09",
           "weekday": 1,
-          "count": 26,
-          "level": 2
+          "count": 0,
+          "level": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2027-08-10",
           "weekday": 2,
-          "count": 21,
-          "level": 2
+          "count": 0,
+          "level": 0
         },
         {
-          "date": "2026-11-11",
+          "date": "2027-08-11",
           "weekday": 3,
-          "count": 39,
-          "level": 3
+          "count": 0,
+          "level": 0
         },
         {
-          "date": "2026-11-12",
+          "date": "2027-08-12",
           "weekday": 4,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-11-13",
+          "date": "2027-08-13",
           "weekday": 5,
-          "count": 9,
-          "level": 1
+          "count": 0,
+          "level": 0
         },
         {
-          "date": "2026-11-14",
+          "date": "2027-08-14",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -2145,93 +1528,46 @@
       ]
     },
     {
-      "firstDay": "2026-11-15",
+      "firstDay": "2027-08-15",
       "contributionDays": [
         {
-          "date": "2026-11-15",
+          "date": "2027-08-15",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-11-16",
+          "date": "2027-08-16",
           "weekday": 1,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2027-08-17",
           "weekday": 2,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-11-18",
+          "date": "2027-08-18",
           "weekday": 3,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-11-19",
+          "date": "2027-08-19",
           "weekday": 4,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-11-20",
-          "weekday": 5,
-          "count": 6,
-          "level": 1
-        },
-        {
-          "date": "2026-11-21",
-          "weekday": 6,
-          "count": 6,
-          "level": 1
-        }
-      ]
-    },
-    {
-      "firstDay": "2026-11-22",
-      "contributionDays": [
-        {
-          "date": "2026-11-22",
-          "weekday": 0,
-          "count": 12,
-          "level": 1
-        },
-        {
-          "date": "2026-11-23",
-          "weekday": 1,
-          "count": 6,
-          "level": 1
-        },
-        {
-          "date": "2026-11-24",
-          "weekday": 2,
-          "count": 3,
-          "level": 1
-        },
-        {
-          "date": "2026-11-25",
-          "weekday": 3,
-          "count": 3,
-          "level": 1
-        },
-        {
-          "date": "2026-11-26",
-          "weekday": 4,
-          "count": 15,
-          "level": 1
-        },
-        {
-          "date": "2026-11-27",
+          "date": "2027-08-20",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-11-28",
+          "date": "2027-08-21",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -2239,46 +1575,46 @@
       ]
     },
     {
-      "firstDay": "2026-11-29",
+      "firstDay": "2027-08-22",
       "contributionDays": [
         {
-          "date": "2026-11-29",
+          "date": "2027-08-22",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-11-30",
+          "date": "2027-08-23",
           "weekday": 1,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2027-08-24",
           "weekday": 2,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-12-02",
+          "date": "2027-08-25",
           "weekday": 3,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-12-03",
+          "date": "2027-08-26",
           "weekday": 4,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-12-04",
+          "date": "2027-08-27",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-12-05",
+          "date": "2027-08-28",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -2286,46 +1622,46 @@
       ]
     },
     {
-      "firstDay": "2026-12-06",
+      "firstDay": "2027-08-29",
       "contributionDays": [
         {
-          "date": "2026-12-06",
+          "date": "2027-08-29",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-12-07",
+          "date": "2027-08-30",
           "weekday": 1,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2027-08-31",
           "weekday": 2,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-12-09",
+          "date": "2027-09-01",
           "weekday": 3,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-12-10",
+          "date": "2027-09-02",
           "weekday": 4,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-12-11",
+          "date": "2027-09-03",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-12-12",
+          "date": "2027-09-04",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -2333,46 +1669,46 @@
       ]
     },
     {
-      "firstDay": "2026-12-13",
+      "firstDay": "2027-09-05",
       "contributionDays": [
         {
-          "date": "2026-12-13",
+          "date": "2027-09-05",
           "weekday": 0,
-          "count": 17,
-          "level": 2
+          "count": 0,
+          "level": 0
         },
         {
-          "date": "2026-12-14",
+          "date": "2027-09-06",
           "weekday": 1,
-          "count": 66,
-          "level": 4
+          "count": 0,
+          "level": 0
         },
         {
-          "date": "2026-12-15",
+          "date": "2027-09-07",
           "weekday": 2,
-          "count": 27,
-          "level": 2
+          "count": 0,
+          "level": 0
         },
         {
-          "date": "2026-12-16",
+          "date": "2027-09-08",
           "weekday": 3,
-          "count": 9,
-          "level": 1
+          "count": 0,
+          "level": 0
         },
         {
-          "date": "2026-12-17",
+          "date": "2027-09-09",
           "weekday": 4,
-          "count": 30,
-          "level": 2
+          "count": 0,
+          "level": 0
         },
         {
-          "date": "2026-12-18",
+          "date": "2027-09-10",
           "weekday": 5,
-          "count": 6,
-          "level": 1
+          "count": 0,
+          "level": 0
         },
         {
-          "date": "2026-12-19",
+          "date": "2027-09-11",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -2380,46 +1716,46 @@
       ]
     },
     {
-      "firstDay": "2026-12-20",
+      "firstDay": "2027-09-12",
       "contributionDays": [
         {
-          "date": "2026-12-20",
+          "date": "2027-09-12",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-12-21",
+          "date": "2027-09-13",
           "weekday": 1,
-          "count": 12,
-          "level": 1
+          "count": 0,
+          "level": 0
         },
         {
-          "date": "2026-12-22",
+          "date": "2027-09-14",
           "weekday": 2,
-          "count": 27,
-          "level": 2
+          "count": 0,
+          "level": 0
         },
         {
-          "date": "2026-12-23",
+          "date": "2027-09-15",
           "weekday": 3,
-          "count": 63,
-          "level": 4
+          "count": 0,
+          "level": 0
         },
         {
-          "date": "2026-12-24",
+          "date": "2027-09-16",
           "weekday": 4,
-          "count": 6,
-          "level": 1
+          "count": 0,
+          "level": 0
         },
         {
-          "date": "2026-12-25",
+          "date": "2027-09-17",
           "weekday": 5,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-12-26",
+          "date": "2027-09-18",
           "weekday": 6,
           "count": 0,
           "level": 0
@@ -2427,35 +1763,699 @@
       ]
     },
     {
-      "firstDay": "2026-12-27",
+      "firstDay": "2027-09-19",
       "contributionDays": [
         {
-          "date": "2026-12-27",
+          "date": "2027-09-19",
           "weekday": 0,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-12-28",
+          "date": "2027-09-20",
           "weekday": 1,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-12-29",
+          "date": "2027-09-21",
           "weekday": 2,
-          "count": 21,
-          "level": 2
+          "count": 0,
+          "level": 0
         },
         {
-          "date": "2026-12-30",
+          "date": "2027-09-22",
           "weekday": 3,
           "count": 0,
           "level": 0
         },
         {
-          "date": "2026-12-31",
+          "date": "2027-09-23",
           "weekday": 4,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-09-24",
+          "weekday": 5,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-09-25",
+          "weekday": 6,
+          "count": 0,
+          "level": 0
+        }
+      ]
+    },
+    {
+      "firstDay": "2027-09-26",
+      "contributionDays": [
+        {
+          "date": "2027-09-26",
+          "weekday": 0,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-09-27",
+          "weekday": 1,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-09-28",
+          "weekday": 2,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-09-29",
+          "weekday": 3,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-09-30",
+          "weekday": 4,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-10-01",
+          "weekday": 5,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-10-02",
+          "weekday": 6,
+          "count": 0,
+          "level": 0
+        }
+      ]
+    },
+    {
+      "firstDay": "2027-10-03",
+      "contributionDays": [
+        {
+          "date": "2027-10-03",
+          "weekday": 0,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-10-04",
+          "weekday": 1,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-10-05",
+          "weekday": 2,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-10-06",
+          "weekday": 3,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-10-07",
+          "weekday": 4,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-10-08",
+          "weekday": 5,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-10-09",
+          "weekday": 6,
+          "count": 0,
+          "level": 0
+        }
+      ]
+    },
+    {
+      "firstDay": "2027-10-10",
+      "contributionDays": [
+        {
+          "date": "2027-10-10",
+          "weekday": 0,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-10-11",
+          "weekday": 1,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-10-12",
+          "weekday": 2,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-10-13",
+          "weekday": 3,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-10-14",
+          "weekday": 4,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-10-15",
+          "weekday": 5,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-10-16",
+          "weekday": 6,
+          "count": 0,
+          "level": 0
+        }
+      ]
+    },
+    {
+      "firstDay": "2027-10-17",
+      "contributionDays": [
+        {
+          "date": "2027-10-17",
+          "weekday": 0,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-10-18",
+          "weekday": 1,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-10-19",
+          "weekday": 2,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-10-20",
+          "weekday": 3,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-10-21",
+          "weekday": 4,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-10-22",
+          "weekday": 5,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-10-23",
+          "weekday": 6,
+          "count": 0,
+          "level": 0
+        }
+      ]
+    },
+    {
+      "firstDay": "2027-10-24",
+      "contributionDays": [
+        {
+          "date": "2027-10-24",
+          "weekday": 0,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-10-25",
+          "weekday": 1,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-10-26",
+          "weekday": 2,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-10-27",
+          "weekday": 3,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-10-28",
+          "weekday": 4,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-10-29",
+          "weekday": 5,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-10-30",
+          "weekday": 6,
+          "count": 0,
+          "level": 0
+        }
+      ]
+    },
+    {
+      "firstDay": "2027-10-31",
+      "contributionDays": [
+        {
+          "date": "2027-10-31",
+          "weekday": 0,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-11-01",
+          "weekday": 1,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-11-02",
+          "weekday": 2,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-11-03",
+          "weekday": 3,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-11-04",
+          "weekday": 4,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-11-05",
+          "weekday": 5,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-11-06",
+          "weekday": 6,
+          "count": 0,
+          "level": 0
+        }
+      ]
+    },
+    {
+      "firstDay": "2027-11-07",
+      "contributionDays": [
+        {
+          "date": "2027-11-07",
+          "weekday": 0,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-11-08",
+          "weekday": 1,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-11-09",
+          "weekday": 2,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-11-10",
+          "weekday": 3,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-11-11",
+          "weekday": 4,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-11-12",
+          "weekday": 5,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-11-13",
+          "weekday": 6,
+          "count": 0,
+          "level": 0
+        }
+      ]
+    },
+    {
+      "firstDay": "2027-11-14",
+      "contributionDays": [
+        {
+          "date": "2027-11-14",
+          "weekday": 0,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-11-15",
+          "weekday": 1,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-11-16",
+          "weekday": 2,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-11-17",
+          "weekday": 3,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-11-18",
+          "weekday": 4,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-11-19",
+          "weekday": 5,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-11-20",
+          "weekday": 6,
+          "count": 0,
+          "level": 0
+        }
+      ]
+    },
+    {
+      "firstDay": "2027-11-21",
+      "contributionDays": [
+        {
+          "date": "2027-11-21",
+          "weekday": 0,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-11-22",
+          "weekday": 1,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-11-23",
+          "weekday": 2,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-11-24",
+          "weekday": 3,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-11-25",
+          "weekday": 4,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-11-26",
+          "weekday": 5,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-11-27",
+          "weekday": 6,
+          "count": 0,
+          "level": 0
+        }
+      ]
+    },
+    {
+      "firstDay": "2027-11-28",
+      "contributionDays": [
+        {
+          "date": "2027-11-28",
+          "weekday": 0,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-11-29",
+          "weekday": 1,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-11-30",
+          "weekday": 2,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-12-01",
+          "weekday": 3,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-12-02",
+          "weekday": 4,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-12-03",
+          "weekday": 5,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-12-04",
+          "weekday": 6,
+          "count": 0,
+          "level": 0
+        }
+      ]
+    },
+    {
+      "firstDay": "2027-12-05",
+      "contributionDays": [
+        {
+          "date": "2027-12-05",
+          "weekday": 0,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-12-06",
+          "weekday": 1,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-12-07",
+          "weekday": 2,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-12-08",
+          "weekday": 3,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-12-09",
+          "weekday": 4,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-12-10",
+          "weekday": 5,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-12-11",
+          "weekday": 6,
+          "count": 0,
+          "level": 0
+        }
+      ]
+    },
+    {
+      "firstDay": "2027-12-12",
+      "contributionDays": [
+        {
+          "date": "2027-12-12",
+          "weekday": 0,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-12-13",
+          "weekday": 1,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-12-14",
+          "weekday": 2,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-12-15",
+          "weekday": 3,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-12-16",
+          "weekday": 4,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-12-17",
+          "weekday": 5,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-12-18",
+          "weekday": 6,
+          "count": 0,
+          "level": 0
+        }
+      ]
+    },
+    {
+      "firstDay": "2027-12-19",
+      "contributionDays": [
+        {
+          "date": "2027-12-19",
+          "weekday": 0,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-12-20",
+          "weekday": 1,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-12-21",
+          "weekday": 2,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-12-22",
+          "weekday": 3,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-12-23",
+          "weekday": 4,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-12-24",
+          "weekday": 5,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-12-25",
+          "weekday": 6,
+          "count": 0,
+          "level": 0
+        }
+      ]
+    },
+    {
+      "firstDay": "2027-12-26",
+      "contributionDays": [
+        {
+          "date": "2027-12-26",
+          "weekday": 0,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-12-27",
+          "weekday": 1,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-12-28",
+          "weekday": 2,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-12-29",
+          "weekday": 3,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-12-30",
+          "weekday": 4,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2027-12-31",
+          "weekday": 5,
           "count": 0,
           "level": 0
         }
